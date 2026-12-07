@@ -86,7 +86,7 @@ On the side, I'm learning **HTML**, **CSS** and **web development** by rebuildin
 
 | | Course | Status |
 |:---:|:---|:---:|
-| ◈ | Cibersecurity | 🔄 In Progress |
+| ◈ | Cybersecurity | 🔄 In Progress |
 | ◈ | Redes de Computadores e Internet. | ✅ Complete |
 
 ---
