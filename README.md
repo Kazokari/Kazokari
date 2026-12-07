@@ -82,16 +82,6 @@ On the side, I'm learning **HTML**, **CSS** and **web development** by rebuildin
 
 ---
 
-## 📜 Contribution Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Kazokari&bg_color=0d0d0d&color=c9a84c&line=c9a84c&point=ffffff&area=true&area_color=1a1200&hide_border=false&border_color=2a2a2a&title_color=c9a84c)](https://github.com/Kazokari)
-
-</div>
-
----
-
 ## 🕯️ Bonfires Lit — Education
 
 | | Course | Status |
